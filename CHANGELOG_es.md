@@ -2,9 +2,13 @@
 
 Los cambios notables de nv-theme-color-adjustments. El proyecto no tiene
 etiquetas de versión ni publicaciones, así que las entradas llevan fecha;
-el código está en [GitHub](https://github.com/nivaca/nv-theme-color-adjustments)
-y en [Codeberg](https://codeberg.org/nivaca/nv-theme-color-adjustments).
+el código está en [GitHub](https://github.com/nivaca/nv-theme-color-adjustments).
 La cabecera del paquete le da la versión 1.1.
+
+## 2026-12-01
+
+- El código se publica solo en GitHub; el repositorio de Codeberg ya no se
+  mantiene al día.
 
 ## 2026-08-30
 

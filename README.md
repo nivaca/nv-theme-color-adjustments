@@ -177,12 +177,12 @@ This loads the file directly, with no build step in between, which is the most c
   :demand t)
 ```
 
-For a host that straight.el does not know about, give the full clone URL instead:
+The full clone URL works as well, in place of `:host` and the short name:
 
 ```elisp
 :straight (nv-theme-color-adjustments
            :type git
-           :repo "https://codeberg.org/nivaca/nv-theme-color-adjustments.git")
+           :repo "https://github.com/nivaca/nv-theme-color-adjustments.git")
 ```
 
 ## Updating an installed copy
